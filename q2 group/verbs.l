@@ -71,6 +71,8 @@
 #include <stdlib.h>    /* EXIT_SUCCESS and EXIT_FAILURE return codes     */
 %}
 
+%option caseless
+
 %%
 
 is|am|are|were|was|be|being|been|do|does|did|will|would|should|can|could|has|have|had|go   {
