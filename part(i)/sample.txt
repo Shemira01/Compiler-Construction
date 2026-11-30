@@ -1,0 +1,2 @@
+The robot moved 3 metres.
+Hello, Juja!
