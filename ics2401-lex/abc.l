@@ -19,7 +19,7 @@
  *
  *  DESIGN DECISIONS
  *  ----------------
- *  - EVERY occurrence is replaced, even inside a longer word,
+ *  - EVERY occurrence is replaced, even inside a longer word this is,
  *    because the question says "every occurrence":
  *        "fabcab"  ->  "fABCab"
  *        "abcd"    ->  "ABCd"
@@ -80,4 +80,5 @@ int main(int argc, char *argv[])
 int yywrap(void)
 {
     return 1;
+
 }
